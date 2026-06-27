@@ -1,0 +1,19 @@
+ja:
+  # 1つ目のエラー（バリデーションメッセージ）の解決
+  errors:
+    messages:
+      blank: "を入力してください"
+      invalid: "は不正な値です"
+      taken: "はすでに存在します"
+
+  # 2つ目のエラー（テストが「メールアドレス」「姓」を探せない）の解決
+  activerecord:
+    models:
+      user: "ユーザー"
+    attributes:
+      user:
+        last_name: "姓"
+        first_name: "名"
+        email: "メールアドレス"
+        password: "パスワード"
+        password_confirmation: "パスワード確認"
